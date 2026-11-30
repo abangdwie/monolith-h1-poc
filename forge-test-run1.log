@@ -1,0 +1,42 @@
+Compiling 1 files with Solc 0.8.20
+Solc 0.8.20 finished in 18.65s
+Compiler run successful!
+
+Ran 3 tests for test/H1PoC.t.sol:H1PoC
+[PASS] test_Control_NoDonation_BorrowLimitedToTrueValue() (gas: 1576612)
+Logs:
+  control true borrowing power (invUSD): 931160
+  control borrowed at true price (invUSD): 921848
+
+[PASS] test_DonationAlone_MovesFeedPrice() (gas: 685099)
+Logs:
+  donation-only rate before (INV wei): 1041679421095837157
+  donation-only rate after (INV wei): 1086439575640243510
+  donation-only price before (USD 1e18): 765262798
+  donation-only price after (USD 1e18): 798145546
+
+[PASS] test_H1_DonationInflatesFeedAndEnablesUnbackedBorrow() (gas: 2263811)
+Logs:
+  baseline totalAssets INV: 232724
+  baseline totalSupply sINV: 223412
+  baseline previewRedeem 1 sINV (INV wei): 1041679421095837157
+  baseline feed price (USD 1e18): 765262798
+  baseline lender price (USD 1e18): 765262798
+  attacker sINV shares: 187197
+  attacker fraction of sINV supply (bps): 4559
+  after donation totalAssets INV: 927724
+  after donation previewRedeem 1 sINV (INV wei): 2259377843114223804
+  after donation feed price (USD 1e18): 1659836775
+  borrowing power at inflated price (invUSD): 2019664
+  borrowing power at TRUE price (invUSD): 931160
+  invUSD actually borrowed: 1999468
+  attacker debt on lender: 1999468
+  UNBACKED invUSD borrowed (no true collateral): 1068307
+  freePsmAssets USDS (exit liquidity): 235157
+  invUSD Coin totalSupply: 2510495
+  getSellAmountOut(borrowed) USDS: 1999468
+  sold 100k invUSD -> USDS received: 99999
+
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 1.02s (33.75ms CPU time)
+
+Ran 1 test suite in 1.02s (1.02s CPU time): 3 tests passed, 0 failed, 0 skipped (3 total tests)
